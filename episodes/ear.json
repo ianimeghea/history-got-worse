@@ -1,0 +1,132 @@
+{
+ "music": {
+  "bpm": 116,
+  "chords": [
+   [
+    50,
+    53,
+    57
+   ],
+   [
+    46,
+    50,
+    53
+   ],
+   [
+    43,
+    46,
+    50
+   ],
+   [
+    45,
+    49,
+    52
+   ]
+  ],
+  "drums": 1,
+  "drop": 0
+ },
+ "voice": "bm_george",
+ "speed": 1.14,
+ "tempo": 1.14,
+ "channel": "hgw",
+ "lines": [
+  [
+   "hook",
+   "In {seventeen thirty-nine|1739}, Britain went to war over an ear.",
+   0.3
+  ],
+  [
+   "ship",
+   "In {seventeen thirty-one|1731}, Spanish coast guards stopped a British ship off Cuba.",
+   0.15
+  ],
+  [
+   "cut",
+   "They accused captain Robert Jenkins of smuggling. And they cut off his ear.",
+   0.3
+  ],
+  [
+   "back",
+   "Could I have that back, please?",
+   0.35,
+   "jenkins"
+  ],
+  [
+   "years",
+   "Seven years later, Jenkins told his story to Parliament.",
+   0.15
+  ],
+  [
+   "jar",
+   "And reportedly, he brought the ear. In a jar.",
+   0.35
+  ],
+  [
+   "mp",
+   "An outrage! This means war!",
+   0.3,
+   "mp"
+  ],
+  [
+   "war",
+   "So in {seventeen thirty-nine|1739}, Britain declared war on Spain.",
+   0.2
+  ],
+  [
+   "fleet",
+   "Two years later, a giant British fleet sailed for Cartagena, in South America.",
+   0.2
+  ],
+  [
+   "lezo",
+   "Its defender, Blas de Lezo, had already lost a leg, an eye, and the use of an arm.",
+   0.3
+  ],
+  [
+   "sure",
+   "Britain was so sure of victory, it made the medals early.",
+   0.15
+  ],
+  [
+   "kneel",
+   "They showed Lezo, kneeling to the British admiral.",
+   0.3
+  ],
+  [
+   "leg",
+   "Kneeling? On one leg?",
+   0.35,
+   "lezo"
+  ],
+  [
+   "gave",
+   "After about two months, the British gave up and sailed away.",
+   0.2
+  ],
+  [
+   "medals",
+   "The medals were already out.",
+   0.3
+  ],
+  [
+   "end",
+   "Britain went to war over one man's ear, and was beaten by a man with one eye.",
+   0.7
+  ]
+ ],
+ "cast": {
+  "jenkins": {
+   "ref": "gruff",
+   "tempo": 1.05
+  },
+  "mp": {
+   "ref": "pompous",
+   "tempo": 1.05
+  },
+  "lezo": {
+   "ref": "deadpan",
+   "tempo": 1.05
+  }
+ }
+}
