@@ -1,0 +1,17 @@
+ear hook 0.12 3.22 |  In 1739, Britain went to war over an ear. In 1739, Britain went to war over an ear.
+ear ship 3.64 3.91 |  In 1731, Spanish coast guard stopped a British ship off Cuba.
+ear cut 7.7 3.32 |  They accused Captain Robert Jenkins of smuggling, and they cut off his ear.
+ear back 11.32 1.43 |  Could I have that back, please?
+ear years 13.1 2.78 |  Seven years later, Jenkins told his story to Parliament.
+ear jar 16.03 2.62 |  and reportedly he brought the ear in a jar.
+ear mp 19.0 2.67 |  An outrage? This means war.
+ear war 21.97 2.87 |  So in 1739 Britain declared war on Spain.
+ear fleet 25.05 4.23 |  Two years later, a giant British fleet sailed for Cartagena in South America.
+ear lezo 29.48 5.6 |  Its defender, blasta lezo, had already lost a leg, an eye, and the use of an arm.
+ear sure 35.38 2.84 |  Britain was so sure of victory, it made the medals early.
+ear kneel 38.37 2.37 |  They showed Leso kneeling to the British admiral.
+ear leg 41.04 1.66 |  kneeling on one leg.
+ear gave 43.05 3.05 |  After about two months, the British gave up and sailed away.
+ear medals 46.29 1.28 |  The metals were already out.
+ear end 47.87 4.24 |  Britain went to war over one man's ear and was beaten by a man with one eye.
+== ear 52.81
